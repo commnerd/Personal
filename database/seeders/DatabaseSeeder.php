@@ -15,9 +15,12 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        User::factory()->create([
-            'name' => 'Test User',
-        ]);
+        if(User::where('email', 'commnerd@gmail.com')->count() <= 0) {
+            User::factory()->create([
+                'name' => 'Michael J. Miller',
+                'email' => 'commnerd@gmail.com',
+            ]);
+        }
 
         $this->call([
             TagSeeder::class,
