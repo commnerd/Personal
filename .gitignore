@@ -1,20 +1,17 @@
-vendor/
-node_modules/
-npm-debug.log
+# Rust
+/target
 
-# Laravel 4 specific
-bootstrap/compiled.php
-app/storage/
+# Node and Vite
+/node_modules
+/.vite
 
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
-storage/*.key
-.env.*.php
-.env.php
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
 .env
-Homestead.yaml
-Homestead.json
-
-# Rocketeer PHP task runner and deployment package. https://github.com/rocketeers/rocketeer
-.rocketeer/
+/.cargo/config.local.toml
